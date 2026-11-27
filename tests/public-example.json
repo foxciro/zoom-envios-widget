@@ -1,0 +1,12 @@
+{
+  "codrespuesta": "COD_000",
+  "mensaje": "CONSULTA REALIZADA EXITOSAMENTE",
+  "entidadRespuesta": {
+    "infoZoom": [{"origen":{"nombre":"CARACAS"},"destino":{"nombre":"MARACAIBO"},"descripcion_estatus":"FALLA DE ENLACE"}],
+    "traking": [
+      {"codtracking":3,"codestatus":147,"fechahorareal":"2026-01-03 10:00:00","estatus":{"nombre":"FALLA DE ENLACE","nombreweb":"RETRASO NO PROGRAMADO"},"oficina":{"nombre":"OFICINA DE PRUEBA"},"observacion":"Movimiento sintético para pruebas."},
+      {"codtracking":2,"codestatus":534,"fechahorareal":"2026-01-02 10:00:00","estatus":{"nombre":"EN TRANSITO","nombreweb":"EN TRANSITO A SU DESTINO"}},
+      {"codtracking":1,"codestatus":1,"fechahorareal":"2026-01-01 10:00:00","estatus":{"nombre":"ENVIO PROCESADO","nombreweb":"ENVIO PROCESADO EN ORIGEN"}}
+    ]
+  }
+}

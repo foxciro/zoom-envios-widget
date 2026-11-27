@@ -1,0 +1,16 @@
+**/bin/
+**/obj/
+App/
+dist/
+*.user
+*.suo
+*.pdb
+*.exe
+*.zip
+settings.json
+settings.json.*
+test-failure.txt
+tests/test-results.txt
+.env
+.env.*
+.vs/

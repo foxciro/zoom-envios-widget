@@ -64,10 +64,9 @@ El resultado se escribe en `tests/test-results.txt`. Los fixtures son datos sint
 
 El ejecutable publicado no tiene firma de editor. El código fuente permite inspeccionar y compilar la aplicación.
 
-## Documentación y solicitud
+## Documentación
 
 - [Documentación oficial de las API ZOOM](https://zoom.red/api-documentacion-zoom-envios/).
 - [Colección pública de Postman enlazada por ZOOM](https://documenter.getpostman.com/view/6789630/S1Zz6V2v).
-- [Borrador para consultar autorización y certificación](docs/solicitud-zoom.md).
 
 No se ha enviado una solicitud en nombre del autor ni se ha obtenido aprobación de ZOOM.
